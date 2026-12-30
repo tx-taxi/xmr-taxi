@@ -3,7 +3,7 @@ name: Feature request
 about: Suggest an improvement to the Monero explorer
 ---
 
-<!-- For support, contact https://t.me/hiss. -->
+<!-- For support, contact https://t.me/jammies. -->
 
 ### Problem
 

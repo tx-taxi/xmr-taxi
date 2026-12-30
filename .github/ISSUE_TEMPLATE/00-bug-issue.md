@@ -3,7 +3,7 @@ name: Bug report
 about: Report a problem with the Monero explorer
 ---
 
-<!-- For support or private reports, contact https://t.me/hiss. -->
+<!-- For support or private reports, contact https://t.me/jammies. -->
 
 ### What happened?
 

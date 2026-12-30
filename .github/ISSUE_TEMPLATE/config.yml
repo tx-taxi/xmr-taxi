@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: tx.taxi support
-    url: https://t.me/hiss
+    url: https://t.me/jammies
     about: Ask a question or contact the tx.taxi maintainer.
   - name: Service status
     url: https://status.tx.taxi

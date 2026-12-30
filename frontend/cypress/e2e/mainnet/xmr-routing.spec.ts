@@ -1776,7 +1776,7 @@ describe('XMR routing contract', () => {
       cy.get('app-master-page a.nav-link[aria-label="About xmr.tx.taxi"]').should('have.attr', 'title', 'About xmr.tx.taxi');
       cy.get('app-global-footer app-amount-selector').should('not.exist');
       cy.get('app-global-footer a[href="/uswap"]').should('contain', 'Buy, Sell, & Swap XMR with uSwap');
-      cy.get('app-global-footer a[href="https://t.me/hiss"]').should('contain', 'Contact Us');
+      cy.get('app-global-footer a[href="https://t.me/jammies"]').should('contain', 'Contact Us');
       cy.get('app-global-footer a[href="/status"]').should('contain', 'Instance status');
       cy.get('app-global-footer a[href="/docs"]').should('contain', 'Explorer documentation');
       cy.contains('app-global-footer .footer-credit', 'Made with').should('be.visible');
@@ -1790,7 +1790,7 @@ describe('XMR routing contract', () => {
       cy.contains('Off-ramp from XMR').should('be.visible');
       cy.contains('Convert XMR anywhere').should('be.visible');
       cy.get('a[href="https://app.uswap.net/"]').should('contain', 'Open uSwap');
-      cy.get('a[href="https://t.me/hiss"]').should('contain', 'Contact Us');
+      cy.get('a[href="https://t.me/jammies"]').should('contain', 'Contact Us');
 
       cy.visit('/donate');
       cy.location('pathname').should('eq', '/uswap');
